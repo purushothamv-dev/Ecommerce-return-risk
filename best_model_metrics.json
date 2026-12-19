@@ -1,0 +1,16 @@
+{
+  "selected_model": "logistic_regression",
+  "metrics": {
+    "accuracy": 0.625,
+    "precision": 0.15591397849462366,
+    "recall": 0.48739495798319327,
+    "f1": 0.23625254582484725,
+    "f2": 0.3419811320754717,
+    "roc_auc": 0.5966768092026822,
+    "average_precision": 0.18313828414305972,
+    "true_negatives": 567,
+    "false_positives": 314,
+    "false_negatives": 61,
+    "true_positives": 58
+  }
+}

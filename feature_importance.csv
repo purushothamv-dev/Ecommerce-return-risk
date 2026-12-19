@@ -1,0 +1,11 @@
+feature,importance
+size_mismatch_flag,0.3575821913850941
+delivery_days_est,0.2917879143088856
+customer_tenure_months,0.2707124101708464
+prior_orders,0.14932636869314894
+payment_type_encoded,0.13745027995597608
+gift_purchase,0.09345784398912094
+category_encoded,0.08055995931828505
+discount_pct,0.07512574087366476
+prior_returns,0.025441214128972798
+item_price,0.01634144076399497

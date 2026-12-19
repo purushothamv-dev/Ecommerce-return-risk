@@ -1,0 +1,8 @@
+{
+  "project": "013-ecommerce-return-risk-ml",
+  "rows": 5000,
+  "verification": "passed",
+  "tests": "....                                                                     [100%]\n4 passed in 1.03s",
+  "training": "Selected model: logistic_regression\nAverage precision: 0.1831\nRecall: 0.4874 | F2: 0.3420\nReports saved to /mnt/data/013-ecommerce-return-risk-ml/reports\n",
+  "prediction_demo": "Scored 15 orders -> reports/sample_predictions.csv\n return_probability risk_band\n             0.5833      HIGH\n             0.6910      HIGH\n             0.3297    MEDIUM\n             0.5950      HIGH\n             0.7103      HIGH\n"
+}
